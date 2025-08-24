@@ -15,9 +15,4 @@ cargo run -- --endpoint https://grpc.ny.shyft.to --x-token<gRpc Token>
 --PS: this code only works for Pumpfun Program
 -- DON'T attempt to use the code for any other program
 ## Notes
- 
-  
-### 👤 Author
-#### Twitter: [@KEI_NOVAK](https://x.com/kei_4650)   
-#### Telegram: [@KEI_NOVAK](https://t.me/Kei4650)  
 
